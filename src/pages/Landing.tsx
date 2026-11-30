@@ -351,7 +351,7 @@ export function LandingPage() {
             <Link to="/app">Workspace</Link>
           </div>
 
-          <span>React · Vite · TipTap — Django · DRF</span>
+          <span>JJDP</span>
         </div>
       </footer>
     </div>
